@@ -1,0 +1,283 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#172126">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="description" content="Демонстрационный свадебный сайт-приглашение Саши и Леры — 24 августа 2026 года.">
+  <meta property="og:title" content="Саша & Лера — 24.08.2026">
+  <meta property="og:description" content="Приглашаем вас разделить с нами этот вечер в саду.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="assets/hero-orchard.webp">
+  <title>Саша & Лера — свадебное приглашение</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/hero-orchard.webp" as="image" type="image/webp">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/main.js" defer></script>
+</head>
+<body class="is-loading">
+  <div class="preloader" aria-hidden="true">
+    <span class="preloader__mark">С <i>&</i> Л</span>
+    <span class="preloader__line"></span>
+  </div>
+
+  <header class="site-header" data-header>
+    <a class="site-logo" href="#top" aria-label="Саша и Лера — наверх">С <span>&</span> Л</a>
+
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Открыть меню">
+      <span></span>
+      <span></span>
+    </button>
+
+    <nav class="site-nav" id="site-nav" aria-label="Основная навигация">
+      <a href="#date">Дата</a>
+      <a href="#program">Программа</a>
+      <a href="#place">Место</a>
+      <a href="#rsvp">Ответить</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="top" aria-labelledby="hero-title">
+      <img class="hero__image" src="assets/hero-orchard.webp" alt="Пара идёт по вечернему саду" width="1536" height="1024" fetchpriority="high">
+      <div class="hero__shade"></div>
+      <div class="hero__grain"></div>
+
+      <div class="hero__content">
+        <p class="hero__eyebrow">Приглашение на свадьбу</p>
+        <h1 class="hero__title" id="hero-title">
+          <span>Саша</span>
+          <i>&</i>
+          <span>Лера</span>
+        </h1>
+        <div class="hero__meta">
+          <p>24 августа 2026</p>
+          <p>Москва · 15:30</p>
+        </div>
+      </div>
+
+      <a class="hero__scroll" href="#invitation">
+        <span>Листайте</span>
+        <svg viewBox="0 0 20 44" aria-hidden="true"><path d="M10 1v40m0 0-6-7m6 7 6-7"/></svg>
+      </a>
+    </section>
+
+    <section class="invitation section" id="invitation" aria-labelledby="invitation-title">
+      <div class="container invitation__grid">
+        <div class="invitation__copy reveal">
+          <p class="eyebrow">Дорогие наши</p>
+          <h2 id="invitation-title">Один летний вечер, который мы хотим запомнить вместе с вами</h2>
+          <p class="invitation__lead">Мы женимся — и будем счастливы, если в этот день рядом окажутся самые близкие.</p>
+          <p>Без длинных тостов по расписанию и лишней торжественности. Только сад, тёплый свет, музыка, ужин под яблонями и люди, которых мы любим.</p>
+          <p class="signature">С любовью, Саша и Лера</p>
+        </div>
+
+        <figure class="invitation__visual reveal" data-delay="1">
+          <div class="invitation__arch">
+            <img src="assets/rings-detail.webp" alt="Два кольца, лента, вишня и веточка яблони" width="1122" height="1402" loading="lazy">
+          </div>
+          <figcaption>Вечер в саду · 2026</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="date-section section section--dark" id="date" aria-labelledby="date-title">
+      <div class="container">
+        <div class="date-layout">
+          <div class="date-card reveal">
+            <p class="eyebrow eyebrow--light">Сохраните дату</p>
+            <div class="date-card__number" aria-hidden="true">24</div>
+            <div class="date-card__month">Август · Понедельник</div>
+            <p class="date-card__time">Сбор гостей в 15:30</p>
+            <button class="button button--light" type="button" data-calendar>Добавить в календарь</button>
+          </div>
+
+          <div class="countdown reveal" data-delay="1">
+            <h2 id="date-title">До нашей встречи</h2>
+            <div class="countdown__grid" data-countdown aria-live="polite">
+              <div><strong data-days>00</strong><span>дней</span></div>
+              <div><strong data-hours>00</strong><span>часов</span></div>
+              <div><strong data-minutes>00</strong><span>минут</span></div>
+              <div><strong data-seconds>00</strong><span>секунд</span></div>
+            </div>
+            <p class="countdown__note">Пожалуйста, дайте нам знать о своём решении до 10 августа.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="program section" id="program" aria-labelledby="program-title">
+      <div class="container">
+        <header class="section-heading reveal">
+          <p class="eyebrow">Как пройдёт день</p>
+          <h2 id="program-title">Программа вечера</h2>
+          <p>Можно просто быть рядом — об остальном мы уже позаботились.</p>
+        </header>
+
+        <div class="route" data-route>
+          <svg class="route__line" viewBox="0 0 300 820" preserveAspectRatio="none" aria-hidden="true">
+            <path class="route__base" d="M145 0C270 115 55 170 142 295S260 460 133 555 35 730 155 820"/>
+            <path class="route__progress" data-route-path d="M145 0C270 115 55 170 142 295S260 460 133 555 35 730 155 820"/>
+          </svg>
+
+          <article class="route-stop route-stop--right reveal">
+            <time datetime="2026-08-24T15:30:00+03:00">15:30</time>
+            <div>
+              <h3>Встречаемся в саду</h3>
+              <p>Обнимаемся, знакомимся и берём бокал прохладного лимонада.</p>
+            </div>
+          </article>
+
+          <article class="route-stop route-stop--left reveal">
+            <time datetime="2026-08-24T16:00:00+03:00">16:00</time>
+            <div>
+              <h3>Говорим «да»</h3>
+              <p>Небольшая церемония под яблонями — искренняя и только про нас.</p>
+            </div>
+          </article>
+
+          <article class="route-stop route-stop--right reveal">
+            <time datetime="2026-08-24T17:00:00+03:00">17:00</time>
+            <div>
+              <h3>Ужинаем вместе</h3>
+              <p>Длинный стол, сезонная еда и время поговорить без спешки.</p>
+            </div>
+          </article>
+
+          <article class="route-stop route-stop--left reveal">
+            <time datetime="2026-08-24T20:00:00+03:00">20:00</time>
+            <div>
+              <h3>Танцуем в сумерках</h3>
+              <p>Живой свет, любимые песни и тот самый вишнёвый торт.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="venue section" id="place" aria-labelledby="venue-title">
+      <div class="venue__photo reveal">
+        <img src="assets/orchard-table.webp" alt="Длинный праздничный стол со свечами в яблоневом саду" width="1448" height="1086" loading="lazy">
+        <span class="venue__stamp">55°47’ · 37°18’</span>
+      </div>
+
+      <div class="venue__content reveal" data-delay="1">
+        <p class="eyebrow">Место</p>
+        <h2 id="venue-title">Усадьба<br>«Архангельское»</h2>
+        <p>Московская область, городской округ Красногорск. Встречаемся у входа в Колоннаду.</p>
+        <p class="venue__hint">Для гостей будет организован трансфер от метро «Строгино». Точное время отправления пришлём накануне.</p>
+        <a class="button button--outline" href="https://yandex.ru/maps/?text=%D0%A3%D1%81%D0%B0%D0%B4%D1%8C%D0%B1%D0%B0%20%D0%90%D1%80%D1%85%D0%B0%D0%BD%D0%B3%D0%B5%D0%BB%D1%8C%D1%81%D0%BA%D0%BE%D0%B5" target="_blank" rel="noopener noreferrer">Открыть маршрут <span aria-hidden="true">↗</span></a>
+      </div>
+    </section>
+
+    <section class="details section" aria-labelledby="details-title">
+      <div class="container">
+        <header class="section-heading section-heading--left reveal">
+          <p class="eyebrow">Несколько деталей</p>
+          <h2 id="details-title">Чтобы всем было уютно</h2>
+        </header>
+
+        <div class="details__grid">
+          <article class="detail-card detail-card--dress reveal">
+            <span class="detail-card__index">Dress code</span>
+            <h3>Цвета вечернего сада</h3>
+            <p>Будем рады спокойным природным оттенкам. Главное — выбирайте то, в чём вам хорошо.</p>
+            <div class="swatches" aria-label="Палитра дресс-кода">
+              <span style="--swatch:#253735" title="Хвойный"></span>
+              <span style="--swatch:#879487" title="Шалфей"></span>
+              <span style="--swatch:#CAD5D5" title="Туман"></span>
+              <span style="--swatch:#F1ECE2" title="Молочный"></span>
+              <span style="--swatch:#8D2132" title="Вишня"></span>
+            </div>
+          </article>
+
+          <article class="detail-card reveal" data-delay="1">
+            <span class="detail-card__index">Flowers</span>
+            <h3>Вместо букетов</h3>
+            <p>Подарите нам одну любимую книгу и подпишите её. Так ваши слова останутся с нами надолго.</p>
+          </article>
+
+          <article class="detail-card reveal" data-delay="2">
+            <span class="detail-card__index">Weather</span>
+            <h3>Август бывает разным</h3>
+            <p>Основная часть вечера пройдёт на воздухе. Захватите лёгкий жакет — после заката в саду прохладно.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="rsvp section section--dark" id="rsvp" aria-labelledby="rsvp-title">
+      <div class="container rsvp__grid">
+        <div class="rsvp__intro reveal">
+          <p class="eyebrow eyebrow--light">До 10 августа</p>
+          <h2 id="rsvp-title">Будете<br>с нами?</h2>
+          <p>Ответьте на несколько коротких вопросов — это поможет нам всё подготовить.</p>
+        </div>
+
+        <div class="rsvp__panel reveal" data-delay="1">
+          <form class="rsvp-form" data-rsvp-form novalidate>
+            <div class="field">
+              <label for="guest-name">Ваше имя и фамилия</label>
+              <input id="guest-name" name="name" type="text" autocomplete="name" placeholder="Например, Анна Смирнова" required>
+              <span class="field__error" data-error-for="guest-name"></span>
+            </div>
+
+            <fieldset class="field choice-field">
+              <legend>Сможете прийти?</legend>
+              <div class="choice-grid">
+                <label class="choice-card">
+                  <input type="radio" name="attendance" value="yes" required>
+                  <span>Да, буду</span>
+                </label>
+                <label class="choice-card">
+                  <input type="radio" name="attendance" value="no">
+                  <span>Не смогу</span>
+                </label>
+              </div>
+              <span class="field__error" data-error-for="attendance"></span>
+            </fieldset>
+
+            <div class="field" data-guests-field>
+              <label for="guest-count">Сколько вас будет?</label>
+              <select id="guest-count" name="guests">
+                <option value="1">Буду один / одна</option>
+                <option value="2">Будем вдвоём</option>
+              </select>
+            </div>
+
+            <div class="field" data-food-field>
+              <label for="food-notes">Есть ли пищевые ограничения?</label>
+              <textarea id="food-notes" name="food" rows="3" placeholder="Можно оставить поле пустым"></textarea>
+            </div>
+
+            <label class="consent">
+              <input type="checkbox" name="consent" required>
+              <span>Согласен(на) передать ответ организаторам мероприятия</span>
+            </label>
+            <span class="field__error" data-error-for="consent"></span>
+
+            <button class="button button--light button--submit" type="submit">Отправить ответ</button>
+            <p class="form-note">Это демонстрация: данные никуда не отправляются. В рабочей версии форму можно подключить к Telegram или таблице.</p>
+          </form>
+
+          <div class="form-success" data-form-success hidden tabindex="-1">
+            <span class="form-success__mark" aria-hidden="true">✓</span>
+            <h3>Ответ сохранён</h3>
+            <p data-success-copy>Спасибо! Будем ждать встречи в саду.</p>
+            <button class="text-button" type="button" data-form-reset>Изменить ответ</button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container site-footer__inner">
+      <p class="site-footer__names">Саша <i>&</i> Лера</p>
+      <p>24 · 08 · 2026</p>
+      <p class="site-footer__demo">Демонстрационный концепт: имена, дата и локация заменяются на данные пары.</p>
+    </div>
+  </footer>
+</body>
+</html>
